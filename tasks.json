@@ -1,0 +1,5 @@
+[
+  {"id": 3, "description": Correr na praia, "status": "DONE", "createdAt": "2026-02-19T00:49:29.593040800", "updatedAt": "null"},
+  {"id": 4, "description": Estudar Java, "status": "IN_PROGRESS", "createdAt": "2026-02-19T00:50:18.437239200", "updatedAt": "null"},
+  {"id": 5, "description": Terminar projeto, "status": "TODO", "createdAt": "2026-02-19T01:56:37.821990600", "updatedAt": "null"}
+]
