@@ -16,6 +16,7 @@ public class Main {
         commands.put("delete", new DeleteTaskCommand(taskRepository));
         commands.put("mark-in-progress", new MarkInProgressCommand(taskRepository));
         commands.put("mark-done", new MarkDoneCommand(taskRepository));
+        commands.put("update", new UpdateTaskCommand(taskRepository));
 
         while (true) {
             System.out.print("task-cli > ");

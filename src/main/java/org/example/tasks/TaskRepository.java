@@ -69,6 +69,20 @@ public class TaskRepository {
         save();
     }
 
+    public boolean update(int id, String newDescription) {
+        Task task = tasks.stream()
+                .filter(t -> t.getId() == id)
+                .findFirst()
+                .orElse(null);
+
+        if (task == null) return false;
+
+        task.setDescription(newDescription);
+        task.setUpdatedAt(LocalDateTime.now());
+        save();
+        return true;
+    }
+
 
     private void save() {
         StringBuilder json = new StringBuilder("[\n");
