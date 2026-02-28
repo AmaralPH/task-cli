@@ -38,6 +38,24 @@ Run the Main class using its fully qualified name:
 
 java org.example.Main
 
+---
+
+## 💻 Commands
+
+| Command | Description |
+|---|---|
+| `add <description>` | Add a new task |
+| `update <id> <new description>` | Update the description of an existing task |
+| `delete <id>` | Delete a task |
+| `mark-in-progress <id>` | Mark a task as in-progress |
+| `mark-done <id>` | Mark a task as done |
+| `list` | List all tasks |
+| `list done` | List tasks with status `done` |
+| `list todo` | List tasks with status `todo` |
+| `list in-progress` | List tasks with status `in-progress` |
+
+---
+
 ### 🏗️ Architecture
 The project follows several software engineering best practices:
 
